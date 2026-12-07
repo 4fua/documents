@@ -49,7 +49,7 @@ const DOCUMENTS = [
         <a href="https://note.com/mafua/n/n5f8eae71b2b5">リンク</a>
 
         <h2>【SDVX】新時代のインペリアル到達【19, 20備忘録編】(2025/6/1)</h2>
-        <p>インペリアルになったので記録として書いた記事</p>
+        <p>インペリアルになったので記録として書いた記事、もう旧時代である</p>
         <a href="https://note.com/mafua/n/naa99cd61da86">リンク</a>
 
         <h2>発狂九段合格メモ (2026/4/13)</h2>
@@ -78,6 +78,10 @@ const DOCUMENTS = [
         <p>大学2年でアドカレとして書いた記事(2本目)。重すぎるっぽくてガチですまんの気持ち</p>
         <a href="https://tonevoadventcalendar.hatenablog.com/entry/2025/12/24/215400">リンク</a>
 
+        <h2>【IIDX】SP Lv.12全白 あまり関係なかった生活の意識30選【逆に】(2026/12/6)</h2>
+        <p>大学3年でアドカレとして書いた記事。内容はタイトルの通り。</p>
+        <a href="https://tonevoadventcalendar.hatenablog.com/entry/2026/12/06/000419">リンク</a>
+
       <h1>ページ</h1>
       
         <h2>ハムサ難易度表</h2>
@@ -104,7 +108,8 @@ const DOCUMENTS = [
       <h1>BMS</h1>
 
         <h2>村 [廃村] / カラフル・サウンズ・ポート obj:fua</h2>
-        <p>集0 こういう譜面あったらおもろいやろなあ、みたいなノリで作った譜面。そんそん</p>
+        <p>st0 集0 こういう譜面あったらおもろいやろなあ、みたいなノリで作った譜面。そんそん</p>
+        <p>st0になってどういうことだ？？？？？？？？？？</p>
         <a href="https://mocha-repository.info/songs/165147">mochaIR</a>
 
         <h2>飛翔するG [fu] / HALLPBE.S obj:fua</h2>
@@ -118,5 +123,22 @@ const DOCUMENTS = [
 
     `,
     tags: ["音ゲー", "制作物", "譜面", "まとめ"]
+  },
+  {
+    title: "記事を書きました/譜面がst0に収録されました",
+    date: "2026-12-7",
+    description: "",
+    accordion: true,
+    content: `
+      <h2>記事を書きました</h2>
+        <p>【IIDX】SP Lv.12全白 あまり関係なかった生活の意識30選【逆に】</p>
+        <p>5時間くらいで書いた。記事の方向性が決まってからは結構単純作業だったかも。わりと弐寺erに好評で嬉しいです。</p>
+        <a href="https://tonevoadventcalendar.hatenablog.com/entry/2026/12/06/000419">リンク</a>
+      <h2>譜面がst0に収録されました</h2>
+        <p>村 [廃村] / カラフル・サウンズ・ポート obj:fua</p>
+        <p>ガチ押し高トータルで弱い！って言われそう......稼ぎや入門にぜひ。いつまで残るかな</p>
+        <a href="https://mocha-repository.info/songs/165147">mochaIR</a>
+    `,
+    tags: ["メモ", "音ゲー"]
   }
 ];
