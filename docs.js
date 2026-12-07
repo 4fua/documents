@@ -139,6 +139,6 @@ const DOCUMENTS = [
         <p>ガチ押し高トータルで弱い！って言われそう......稼ぎや入門にぜひ。いつまで残るかな</p>
         <a href="https://mocha-repository.info/songs/165147">mochaIR</a>
     `,
-    tags: ["メモ", "音ゲー"]
+    tags: ["日記", "制作物", "音ゲー"]
   }
 ];
